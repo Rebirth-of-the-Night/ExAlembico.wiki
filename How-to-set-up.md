@@ -14,8 +14,8 @@ import mods.exalembico.Heater;
 Defining coal to act as heat levels 1 and 2 for 80 seconds:
 
 `Heater.addHeaterRecipe(<minecraft:coal>, 1600, 1, 2);`
--# This will allow users to choose between heat levels 1 or 2 within the GUI of the heater, depending on what the alembic recipe requires.
--# Please note that by default, only fire levels 1, 2, and 3 have flame models in the heather. More on how to modify the appearance of the heater at the end.
+This will allow users to choose between heat levels 1 or 2 within the GUI of the heater, depending on what the alembic recipe requires.
+Please note that by default, only fire levels 1, 2, and 3 have flame models in the heather. More on how to modify the appearance of the heater at the end.
 
  
 
